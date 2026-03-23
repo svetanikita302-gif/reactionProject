@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>Меню тестов</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a class="logo" href="index.html">ReactionTest</a>
+            <div class="nav-links">
+                <a href="game_menu.html">Тесты</a>
+                <a href="index.html">Рекорды</a>
+            </div>
+        </div>
+        <div class="nav-right" id="user-info"></div>
+    </nav>
+    <main class="main-content">
+        <article class="game-container">
+            <header class="game-header">
+                <h2>Меню тестов</h2>
+            </header>
+            <section class="game-section">
+                <div class="cards-container">
+                    <a href="game.html" class="card">
+                        <span class="card-text">Зрительная реакция</span>
+                        <span class="card-emoji">👁️</span>
+                    </a>
+                    <a href="game2.html" class="card">
+                        <span class="card-text">Слуховая реакция</span>
+                        <span class="card-emoji">👂</span>
+                    </a>
+                    
+                    <a href="#" class="card card-disabled">
+                        <span class="card-text">тест в разработке</span>
+                        <span class="card-emoji">⚙️</span>
+                    </a>
+                    <a href="#" class="card card-disabled">
+                        <span class="card-text">тест в разработке</span>
+                        <span class="card-emoji">⚙️</span>
+                    </a>
+                    <a href="#" class="card card-disabled">
+                        <span class="card-text">тест в разработке</span>
+                        <span class="card-emoji">⚙️</span>
+                    </a>
+                    <a href="#" class="card card-disabled">
+                        <span class="card-text">тест в разработке</span>
+                        <span class="card-emoji">⚙️</span>
+                    </a>
+                </div>
+            </section>
+        </article>
+    </main>
+    <footer class="footer">
+        <p>© ReactionTest. Локальная версия.</p>
+    </footer>
+    <script src="js/storage.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.storage) {
+                storage.updateUserInfo(); 
+            }
+        });
+    </script>
+</body>
+</html>

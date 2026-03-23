@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>Регистрация</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a class="logo" href="index.html">ReactionTest</a>
+            <div class="nav-links">
+                <a href="game_menu.html">Тесты</a>
+                <a href="index.html">Рекорды</a>
+            </div>
+        </div>
+        <div class="nav-right" id="user-info"></div>
+    </nav>
+    <main class="main-content">
+        <div class="form-container">
+            <h2>Регистрация</h2>
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="username">Имя пользователя:</label>
+                    <input type="text" id="username" placeholder="Введите имя">
+                </div>
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" placeholder="Введите пароль">
+                </div>
+                <button class="btn">Зарегистрироваться</button>
+            </form>
+            <p>Уже зарегистрированы? <a href="login.html">Войти</a></p>
+            <p><a href="index.html">На главную</a></p>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>© ReactionTest. Локальная версия.</p>
+    </footer>
+    <script src="js/storage.js"></script>
+    <script src="js/registration.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.storage) {
+                storage.updateUserInfo();
+            }
+        });
+    </script>
+</body>
+</html>

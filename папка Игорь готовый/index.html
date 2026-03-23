@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title>ReactionTest (локальная версия)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <a class="logo" href="index.html">ReactionTest</a>
+            <div class="nav-links">
+                <a href="game_menu.html">Тесты</a>
+                <a href="index.html">Рекорды</a>
+            </div>
+        </div>
+        <div class="nav-right" id="user-info"></div>
+    </nav>
+    <main class="main-content">
+        <div class="home-page">
+            <h1>Таблица рекордов</h1>
+            <table class="liderboard">
+                <thead>
+                    <tr>
+                        <th>Игрок</th>
+                        <th>Рекорд (мс)</th>
+                        <th>Удачно</th>
+                        <th>Фальстарты</th>
+                        <th>Ошибки</th>
+                        <th>Дата</th>
+                    </tr>
+                </thead>
+                <tbody id="resultsTable"></tbody>
+            </table>
+            <div class="cta">
+                <a class="btn" href="game_menu.html">Тесты</a>
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <p>© ReactionTest. Локальная версия.</p>
+    </footer>
+    <script src="js/storage.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.storage) {
+                storage.initUI();
+            }
+        });
+    </script>
+
+</body>
+</html>
